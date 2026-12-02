@@ -1,0 +1,31 @@
+# @workshop12_api_HostAddress = http://localhost:5253
+@workshop12_api_HostAddress = http://localhost:8080
+
+GET {{workshop12_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{workshop12_api_HostAddress}}/api/employees
+
+###
+POST {{workshop12_api_HostAddress}}/api/employees
+Content-Type: application/json
+
+{
+  "employeeCode": "260004",
+  "name": "Kevin",
+  "department": "Engineering",
+  "email": null
+}
+
+###
+PUT {{workshop12_api_HostAddress}}/api/employees/8
+Content-Type: application/json
+
+{
+  "employeeCode": "260004",
+  "name": "Kevin",
+  "department": "Engineering",
+  "email": "kevin@city.com"
+}
