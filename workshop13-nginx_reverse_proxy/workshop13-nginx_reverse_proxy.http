@@ -1,0 +1,6 @@
+@workshop13_nginx_reverse_proxy_HostAddress = http://localhost:5090
+
+GET {{workshop13_nginx_reverse_proxy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
