@@ -1,0 +1,17 @@
+@workshop13_nginx_reverse_proxy_HostAddress = http://localhost:8090
+
+GET {{workshop13_nginx_reverse_proxy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET  {{workshop13_nginx_reverse_proxy_HostAddress}}/health
+
+###
+POST {{workshop13_nginx_reverse_proxy_HostAddress}}/api/employees
+Content-Type: application/json
+
+{
+    "name": "Jirayu",
+    "employeeCode": "236004",
+    "department": "MIS"
+}
